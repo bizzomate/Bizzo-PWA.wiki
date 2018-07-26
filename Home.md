@@ -6,3 +6,5 @@ A toolkit to build Mendix Progressive Web Apps
 2. extract the content of `bizzo-pwa.zip` into you mendix application root folder.
 3. open your command line and run `npm install` _(make sure you have [Node](https://nodejs.org/en/) and [npm - node package manager](https://nodejs.org/en/) installed on your machine)_
 4. type ` gulp mx-pwa ` _(make sure that you your deployment directory is not empty)_
+
+
