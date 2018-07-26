@@ -8,3 +8,4 @@ A toolkit to build Mendix Progressive Web Apps
 4. type ` gulp mx-pwa ` _(make sure that you your deployment directory is not empty)_
 
 
+
