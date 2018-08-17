@@ -31,7 +31,7 @@ $ npm install gulp-cli -g
 After having node & gulp-cli installed we are now ready to go! 👍 
 
 ### Usage : 
-1. [Download Bizzo PWA Package](https://github.com/bizzomate/Bizzo-PWA/raw/master/build/dist/bizzo-pwa.zip)
+1. [Download Bizzo PWA Package](https://github.com/bizzomate/Bizzo-PWA/releases/tag/v1.0)
 
 2. Extract the content of the downloaded `bizzo-pwa.zip` into your Mendix Application root folder.
 
@@ -180,3 +180,12 @@ This piece of configuration requires you to set **3** different sizes for your a
 
 * ### offlineEnabled (Type : `boolean`, Default `False`)
 Mendix has the ability to create offline enabled apps, set this property to true if your app is offline enabled.
+
+
+
+# Best Practices 👌🐱‍👤:
+* During development, it's recommended to create a separate mendix project settings (different port number) for your PWA, as in your PWA, `service worker` will intersect your app's requests and serve cached static contents (scripts, styles, images, icons, etc ...) if exist, although each time you run `npm run bizzo-pwa` the cached content will be updated, it's better to have a separated settings for your PWA in order to prevent any confusion.
+
+You can achieve that in your Mendix Modeler by doing the following : 
+
+ 
