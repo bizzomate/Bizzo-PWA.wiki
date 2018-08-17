@@ -214,3 +214,18 @@ By doing that you'll ensure that there are NO side effects coming from your PWA 
 * During development, in your chrome dev tools in Service Workers tab check the option **update on reload**, this option will ensure that your service worker `bizzo-sw.js` is always in sync and up to date with the generated version using this generator.
 
 ![Chrome dev tools service workers](https://github.com/bizzomate/Bizzo-PWA/blob/master/docs/images/chrome-sw.PNG?raw=true)
+
+
+
+* How to delete an installed PWA ? 
+
+1. On your desktop/laptop you can delete an installed PWA by typing in the address bar of your chrome browser `chrome://apps/` and then hitting `Enter`, a page with all installed apps will open, then right click on your app's icon and `Remove from chrome`. 
+
+![Chrome dev tools service workers](https://github.com/bizzomate/Bizzo-PWA/blob/master/docs/images/delete-pwa.png?raw=true)
+
+2. On your smart device (phone / tablet), you can just uninstall it as it is a native app.
+
+<img src="https://github.com/bizzomate/Bizzo-PWA/blob/master/docs/images/uninstall-pwa.png?raw=true" alt="Chrome dev tools service workers" width="400px"/>
+
+
+And you can clear your chrome browser cache on your smart device by typing in your address bar `chrome://offline-internals`
