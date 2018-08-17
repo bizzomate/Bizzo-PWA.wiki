@@ -188,4 +188,29 @@ Mendix has the ability to create offline enabled apps, set this property to true
 
 You can achieve that in your Mendix Modeler by doing the following : 
 
- 
+ 1. Create new project configuration.
+
+![New Mendix Project Configuration](https://github.com/bizzomate/Bizzo-PWA/blob/master/docs/images/set_project_settings.png?raw=true)
+
+ 2. And select it while working on your app.
+
+![Select the newly created Mendix Project Configuration](https://github.com/bizzomate/Bizzo-PWA/blob/master/docs/images/new_project_settings.png?raw=true)
+
+ 3. Now let's say you wanna continue working on your project, for instance working on theming your project, you can return to use your previous project settings ( port number ) and have to go `index.html` and comment out the following script `bizzo-sw-register.js` : 
+```html
+
+<!-- <script src="bizzo-sw-register.js"></script> -->
+
+```
+
+By doing that you'll ensure that there are NO side effects coming from your PWA scripts or settings.
+
+
+* What browser to use for development? 
+
+**Chrome** 👍
+
+
+* During development, in your chrome dev tools in Service Workers tab check the option **update on reload**, this option will ensure that your service worker `bizzo-sw.js` is always in sync and up to date with the generated version using this generator.
+
+![Chrome dev tools service workers](https://github.com/bizzomate/Bizzo-PWA/blob/master/docs/images/chrome-sw.PNG?raw=true)
