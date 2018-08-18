@@ -181,6 +181,14 @@ This piece of configuration requires you to set **3** different sizes for your a
 > ```
 >
 > **IMPORTANT** : Icons Must always be placed in your `pwa_icons` folder.
+>
+>
+> **What are these sizes ?**
+>
+> `512x512` icon will be used in your app's splash screen as an icon/ a logo.
+>
+> `128x128` & `192x192` icons will be used for your app's icon on smart devices home screens.
+>
 
 
 * ### offlineEnabled (Type : `boolean`, Default `False`)
@@ -306,5 +314,6 @@ And you can clear your chrome browser cache on your smart device by typing in yo
 </p>
 
 
-
+## Issues
+If encountered any issue while using the generator please report it [here](https://github.com/bizzomate/Bizzo-PWA/issues)
 
